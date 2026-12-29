@@ -124,3 +124,19 @@ Feel free to:
 - Fork the repository
 - Create a feature branch
 - Submit pull requests
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `auth-using-JWT/` | Project directory |
+| `bookstore-server/` | Project directory |
+| `bookstore-server-using-Gin/` | Project directory |
+| `bookstore-server-using-Grpc/` | Project directory |
+| `bookstore-server-with-db/` | Project directory |
+| `console-greeting/` | Project directory |
+| `first-go-server/` | Project directory |
+| `grpc-bidirectional-exercise/` | Project directory |
+| `grpc-greet/` | Project directory |
+| `json-to-struct/` | Project directory |
+| `shared-proto/` | Project directory |
